@@ -1,0 +1,10 @@
+prefix: "&f&l[&c&lLilisAK&f&l]&r "
+messages:
+  reload: "&f已重载配置"
+  toggle: "&f已切换杀戮状态"
+warn:
+  no_perm: "&f你没有权限!"
+  not_enabled: "&f杀戮系统未启用"
+  cooldown: "&f杀戮切换正在冷却中, 剩余 &e{time}"
+  timeout: "&f超过设定的使用时长, 已自动关闭"
+  formula_error: "&f伤害公式错误, 已注销杀戮事件"
